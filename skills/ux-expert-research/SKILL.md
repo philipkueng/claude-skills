@@ -352,3 +352,6 @@ If the project has none, ask once where decisions should live and suggest
   phase 1 for the analogue scan.
 - `references/templates.md`: skeletons for `00`–`03` and the researcher
   appendix. Read when writing each file.
+- When the problem is understood but the solution is open (a new feature or
+  product rather than a fix to what's built), hand over to the
+  `concept-expert-research` skill after phase 2; it shares `00-problem.md`.
