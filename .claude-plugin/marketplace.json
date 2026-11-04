@@ -1,0 +1,12 @@
+{
+  "name": "philipkueng",
+  "description": "Philip Küng's personal Claude Code plugins",
+  "owner": { "name": "Philip Küng" },
+  "plugins": [
+    {
+      "name": "pk",
+      "source": "./",
+      "description": "UX and technical expert research passes, plus the dj-library Figma token import"
+    }
+  ]
+}
