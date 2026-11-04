@@ -1,7 +1,8 @@
 {
-  "name": "pk",
-  "displayName": "Philip's skills",
+  "name": "help",
   "description": "UX and technical expert research passes, plus the dj-library Figma token import",
-  "author": { "name": "Philip Küng" },
+  "author": {
+    "name": "Philip Küng"
+  },
   "repository": "https://github.com/philipkueng/claude-skills"
 }
